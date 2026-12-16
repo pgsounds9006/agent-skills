@@ -2,7 +2,7 @@
 
 ## Codex 설치
 
-이 비공개 저장소를 읽을 수 있는 GitHub 계정으로 Git에 인증한 뒤 실행합니다.
+Git과 Codex CLI를 설치한 뒤 터미널에서 다음 명령을 실행합니다.
 
 ```sh
 codex plugin marketplace add pgsounds9006/agent-skills
