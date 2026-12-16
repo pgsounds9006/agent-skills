@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pgsounds9006",
+  "version": "0.2.1",
+  "author": { "name": "pgsounds9006" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "pgsounds9006",
+        "category": "Productivity"
+      }
+    }
+  }
+}
