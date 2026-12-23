@@ -18,6 +18,7 @@ codex plugin add pgsounds9006@agent-skills
 | [`$pgsounds9006:software-development`](plugins/pgsounds9006/skills/software-development/SKILL.md) | 개발 과정에서 근거와 가정을 구분하고, 무엇을 탐색하고 검증하고 단순화할지 판단합니다. |
 | [`$pgsounds9006:software-design`](plugins/pgsounds9006/skills/software-design/SKILL.md) | 논리적 경계와 Protobuf 입출력 계약을 설계하고 검토합니다. 명시적으로 호출할 때만 적용됩니다. |
 | [`$pgsounds9006:code-conventions`](plugins/pgsounds9006/skills/code-conventions/SKILL.md) | 코드를 작성하거나 검토할 때 가독성과 모듈 구성을 점검합니다. |
+| [`$pgsounds9006:ui-design`](plugins/pgsounds9006/skills/ui-design/SKILL.md) | 사용자가 무엇을 알아차리고 어떻게 조작해야 하는지에 맞춰 화면 배치와 컴포넌트의 책임을 정합니다. |
 
 ## 업데이트
 
